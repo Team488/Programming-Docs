@@ -1,6 +1,6 @@
-# XBot Documentation - Agent Guide
+# XBOT Documentation - Agent Guide
 
-This project is a VitePress documentation site for XBot Robotics Team 488, teaching FRC programming to high school students.
+This project is a VitePress documentation site for XBOT Robotics Team 488, teaching FRC programming to high school students.
 
 ## Project Structure
 
@@ -22,9 +22,9 @@ docs/
 │   ├── 09-pid-logic.md          (PID control)
 │   ├── 10-command-based.md      (Command framework basics)
 │   └── 11-operator-command-map.md (Button bindings)
-├── core-programming/       # Advanced XBot patterns + code examples
+├── core-programming/       # Advanced XBOT patterns + code examples
 │   ├── index.md
-│   ├── patterns/           # XBot design patterns
+│   ├── patterns/           # XBOT design patterns
 │   │   ├── dependency-injection.md
 │   │   ├── providers-factories.md
 │   │   ├── command-based.md
@@ -63,7 +63,7 @@ docs/
 
 ### Pattern Pages (`docs/core-programming/patterns/`)
 - Cover one design pattern per page
-- Link to source code in XBot repos
+- Link to source code in XBOT repos
 - Explain trade-offs and when to use the pattern
 
 ### Tooling Pages (`docs/tooling/`)
@@ -77,6 +77,7 @@ docs/
 - Use code blocks with language tags (```java, ```bash)
 - Use tables for comparisons
 - Keep sections under 200 lines when possible
+- The name XBOT is always in all-caps; the one exception is repository names which use PascalCase by convention (like XbotEdu, TeamXbot2026).
 
 ## Config Updates
 
@@ -109,5 +110,5 @@ All source repositories are available locally as git submodules in `./references
 - `references/SeriouslyCommonLib/` - Shared library
 - `references/frc-docs/` - WPILib official documentation
 
-When referencing code, prefer XBot's patterns over WPILib defaults if they differ.
+When referencing code, prefer XBOT's patterns over WPILib defaults if they differ.
 Use `grep` and `glob` tools to search within these local repositories instead of web fetching.

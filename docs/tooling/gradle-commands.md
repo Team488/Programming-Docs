@@ -54,7 +54,7 @@ gradlew.bat deploy        # Windows
 ./gradlew clean build
 ```
 
-## XBot-Specific Commands
+## XBOT-Specific Commands
 
 ```bash
 # Build with local SeriouslyCommonLib (for library development)

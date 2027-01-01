@@ -1,6 +1,6 @@
 # Curriculum Overview
 
-Welcome to the XBot programming curriculum. You will go from writing your first Java code to making a robot drive itself. No programming experience is needed. The curriculum starts from zero and teaches you everything step by step.
+Welcome to the XBOT programming curriculum. You will go from writing your first Java code to making a robot drive itself. No programming experience is needed. The curriculum starts from zero and teaches you everything step by step.
 
 **The path is two parts: Setup, then the Challenges, in order.** Each step builds on the one before it, so don't skip ahead.
 

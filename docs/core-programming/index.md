@@ -1,6 +1,6 @@
 # Core Programming
 
-Advanced patterns used by XBot to build robust, testable robot code.
+Advanced patterns used by XBOT to build robust, testable robot code.
 
 You should complete the [Curriculum](/curriculum/) before starting these modules. They build on the basics you learned there.
 
@@ -24,4 +24,4 @@ These patterns solve real problems that come up when writing robot code:
 - **Maintainers** handle the transition between human and automatic control
 - **Properties** let you tune values without rebuilding code
 
-Each module links to the actual XBot source code so you can see how the patterns are used in competition robot code.
+Each module links to the actual XBOT source code so you can see how the patterns are used in competition robot code.

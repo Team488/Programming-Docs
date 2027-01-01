@@ -46,7 +46,7 @@ this.frontLeft = motorControllerFactory
         .create(new CANMotorControllerInfo("FrontLeft", 1), this.getPrefix(), "FrontLeft");
 ```
 
-The rest of this page is about *why* XBot builds objects this way, and how the factories are wired up.
+The rest of this page is about *why* XBOT builds objects this way, and how the factories are wired up.
 
 ## The Problem
 
@@ -89,7 +89,7 @@ Dagger works at compile time. It cannot know what values you will need at runtim
 
 [Source: SeriouslyCommonLib PIDManager](https://github.com/Team488/SeriouslyCommonLib/blob/main/src/main/java/xbot/common/math/PIDManager.java)
 
-XBot uses **Dagger Assisted Injection** to combine Dagger-provided dependencies with runtime values.
+XBOT uses **Dagger Assisted Injection** to combine Dagger-provided dependencies with runtime values.
 
 ### Defining a Factory
 
@@ -162,7 +162,7 @@ The key insight: **Dagger provides the factory, you provide the runtime values.*
 
 </details>
 
-## Common XBot Factories
+## Common XBOT Factories
 
 [Source: SeriouslyCommonLib PIDManager](https://github.com/Team488/SeriouslyCommonLib/blob/main/src/main/java/xbot/common/math/PIDManager.java)
 
@@ -292,7 +292,7 @@ public PIDManager(
 
 </details>
 
-**Q3:** Which factory creates motor controllers in XBot?
+**Q3:** Which factory creates motor controllers in XBOT?
 
 - [ ] A) `MotorFactory`
 - [ ] B) `XCANMotorController.XCANMotorControllerFactory`
@@ -304,7 +304,7 @@ public PIDManager(
 
 **B) `XCANMotorController.XCANMotorControllerFactory`**
 
-**Why:** This is the factory class defined inside `XCANMotorController` that creates motor controller instances. It is a nested class (inner class) of `XCANMotorController`. Options A, C, and D do not exist in XBot's codebase. The naming follows the pattern: `ClassName.ClassNameFactory`.
+**Why:** This is the factory class defined inside `XCANMotorController` that creates motor controller instances. It is a nested class (inner class) of `XCANMotorController`. Options A, C, and D do not exist in XBOT's codebase. The naming follows the pattern: `ClassName.ClassNameFactory`.
 
 ```java
 // Usage:

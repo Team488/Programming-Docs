@@ -372,9 +372,9 @@ public class MotorSubsystem {
 
 </details>
 
-## How XBot Uses OOP
+## How XBOT Uses OOP
 
-In the XBot codebase, every physical mechanism on the robot is a **subsystem class** that:
+In the XBOT codebase, every physical mechanism on the robot is a **subsystem class** that:
 
 1. **Encapsulates** its hardware (motors are private)
 2. **Inherits** from `BaseSubsystem` (gets logging, periodic, etc.)
@@ -382,7 +382,7 @@ In the XBot codebase, every physical mechanism on the robot is a **subsystem cla
 4. **Abstracts** hardware details behind clean method names
 
 ```
-XBot Subsystem Structure:
+XBOT Subsystem Structure:
 ┌────────────────────────────────────┐
 │  BaseSubsystem (abstract parent)    │
 │  - periodic()                       │

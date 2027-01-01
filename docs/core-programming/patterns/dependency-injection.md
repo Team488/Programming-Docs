@@ -1,6 +1,6 @@
 # Dependency Injection
 
-How XBot uses Dagger to wire everything together automatically.
+How XBOT uses Dagger to wire everything together automatically.
 
 <details>
 <summary><strong>What is Dependency Injection?</strong></summary>
@@ -91,7 +91,7 @@ public void testShooter() {
 
 </details>
 
-## The XBot Solution: Dagger
+## The XBOT Solution: Dagger
 
 [Source: TeamXbot2026 ShooterSubsystem](https://github.com/Team488/TeamXbot2026/blob/main/src/main/java/competition/subsystems/shooter/ShooterSubsystem.java)
 
@@ -150,7 +150,7 @@ Dagger figures out:
 
 </details>
 
-## How Dagger Works in XBot
+## How Dagger Works in XBOT
 
 [Source: TeamXbot2026 RobotComponent](https://github.com/Team488/TeamXbot2026/blob/main/src/main/java/competition/injection/components/RobotComponent.java)
 
