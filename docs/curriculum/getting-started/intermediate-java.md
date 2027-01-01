@@ -1,8 +1,8 @@
 # Intermediate Java
 
-Java features used heavily in XBot code that go beyond the basics.
+Java features used heavily in XBOT code that go beyond the basics.
 
-The concepts here appear in nearly every XBot subsystem. You will see them in the competition robot code and SeriouslyCommonLib.
+The concepts here appear in nearly every XBOT subsystem. You will see them in the competition robot code and SeriouslyCommonLib.
 
 ## 1. Generics `<T>`
 
@@ -35,9 +35,9 @@ Supplier<Double> valueSupplier;
 Consumer<String> logger;
 ```
 
-### Why Generics Matter in XBot
+### Why Generics Matter in XBOT
 
-Every `List`, `Map`, and `Optional` in the codebase uses generics. You cannot read or write XBot code without understanding `< >`.
+Every `List`, `Map`, and `Optional` in the codebase uses generics. You cannot read or write XBOT code without understanding `< >`.
 
 ```java
 // From TeamXbot2026 ShooterSubsystem -- storing motors in a typed list
@@ -64,7 +64,7 @@ names.get(0);       // "Drive" -- access by index
 names.size();       // 3
 names.contains("Drive");  // true
 
-// XBot pattern: storing all motors of a subsystem
+// XBOT pattern: storing all motors of a subsystem
 List<XCANMotorController> shooterMotors = new ArrayList<>();
 shooterMotors.add(leftMotor);
 shooterMotors.add(rightMotor);
@@ -80,7 +80,7 @@ motorSpeeds.put("FrontRight", 0.75);
 motorSpeeds.get("FrontLeft");    // 0.5
 motorSpeeds.containsKey("RearLeft");  // false
 
-// XBot pattern: mapping configuration data
+// XBOT pattern: mapping configuration data
 Map<CANBusId, List<CANDevice>> devicesByBus = new HashMap<>();
 devicesByBus.computeIfAbsent(busId, k -> new ArrayList<>()).add(device);
 ```
@@ -136,7 +136,7 @@ if (getMotor().isPresent()) {
 }
 ```
 
-### Why XBot Uses Optional
+### Why XBOT Uses Optional
 
 Hardware might not be connected during testing. Methods return `Optional` so the caller must consciously decide what to do when the hardware is absent.
 
@@ -185,7 +185,7 @@ x -> x * 2
 }
 ```
 
-### Where XBot Uses Lambdas
+### Where XBOT Uses Lambdas
 
 ```java
 // 1. With Optional -- only run if value exists
@@ -235,7 +235,7 @@ this::setForward          // Method reference
 x -> Math.abs(x)          // Lambda
 Math::abs                 // Method reference
 
-// In XBot commands
+// In XBOT commands
 new NamedRunCommand("Forward", this::setForward, this);
 new NamedRunCommand("Stop", this::stop, this);
 
@@ -292,7 +292,7 @@ String longest = names.stream()
     .orElse("");
 ```
 
-### Real XBot Examples
+### Real XBOT Examples
 
 ```java
 // Converting blue to red alliance poses
@@ -355,7 +355,7 @@ MotorState state = MotorState.STOPPED;
 if (state == MotorState.RUNNING) { }  // Safe, compiler catches typos
 ```
 
-### Enums in XBot
+### Enums in XBOT
 
 ```java
 // Defining robot states
@@ -382,7 +382,7 @@ public enum ReefFace {
 
 ### Why Enums Matter
 
-Enums replace "magic strings" and integer constants with readable, type-safe names. Every state machine in XBot uses them.
+Enums replace "magic strings" and integer constants with readable, type-safe names. Every state machine in XBOT uses them.
 
 ## 8. `var` Keyword
 
@@ -406,7 +406,7 @@ var values = new HashMap<String, Double>();
 | `var motors = new ArrayList<XCANMotorController>();` | `var result = someMethod();` // What type is result? |
 | `var name = subsystem.getName();` // Clearly String | `var value = complexOperation();` // What is this? |
 
-### XBot Usage
+### XBOT Usage
 
 ```java
 var motors = new ArrayList<XCANMotorController>(3);
@@ -467,7 +467,7 @@ import static edu.wpi.first.units.Units.RPM;
 double rpm = RPM.of(5000);  // Cleaner!
 ```
 
-Static imports are used extensively in XBot for WPILib units (`RPM`, `Meters`, `Seconds`, etc.).
+Static imports are used extensively in XBOT for WPILib units (`RPM`, `Meters`, `Seconds`, etc.).
 
 ## 10. Modern `switch` Expressions
 
@@ -495,7 +495,7 @@ String result = switch (color) {
 };
 ```
 
-### XBot Examples
+### XBOT Examples
 
 ```java
 return switch (symmetry) {
@@ -529,7 +529,7 @@ public class Point {
 public record Point(double x, double y) { }
 ```
 
-### Records in XBot
+### Records in XBOT
 
 ```java
 // CAN bus identification
@@ -613,12 +613,12 @@ var config = new MotorConfig.Builder()
     .build();
 ```
 
-### Why XBot Uses Builders
+### Why XBOT Uses Builders
 
-Many XBot configuration objects have 5-10+ optional parameters. A constructor with that many arguments is unreadable -- you would have to count positions to know what each value means. The builder makes every value self-documenting.
+Many XBOT configuration objects have 5-10+ optional parameters. A constructor with that many arguments is unreadable -- you would have to count positions to know what each value means. The builder makes every value self-documenting.
 
 ```java
-// XBot real example: configuring a PID controller
+// XBOT real example: configuring a PID controller
 var pidProperties = new XCANMotorControllerPIDProperties.Builder()
     .withVelocityFeedForward(0.01)
     .withMaxPowerOutput(1.0)
@@ -673,7 +673,7 @@ Consumer<XCANMotorController> motorStopper = m -> m.setPower(0);
 // Apply to everything
 motors.forEach(motorStopper);
 
-// In XBot: iterate over all swerve modules
+// In XBOT: iterate over all swerve modules
 forEachSwerveModule(SwerveModuleSubsystem::refreshDataFrame);
 ```
 
@@ -685,7 +685,7 @@ Predicate<XCANMotorController> isRunning = m -> m.getVelocity() > 0;
 // Check if any motor is running
 boolean anyRunning = motors.stream().anyMatch(isRunning);
 
-// In XBot: soft limits
+// In XBOT: soft limits
 BooleanSupplier reverseLimit = () -> getPosition() < minHeight;
 ```
 
@@ -741,7 +741,7 @@ Annotations are metadata -- they don't change what the code does, but tools (Dag
 
 **B) The motor might or might not be present**
 
-`Optional` represents a value that may be absent. Common in XBot when hardware might not be connected. You must handle both cases -- when the value exists and when it does not.
+`Optional` represents a value that may be absent. Common in XBOT when hardware might not be connected. You must handle both cases -- when the value exists and when it does not.
 
 </details>
 

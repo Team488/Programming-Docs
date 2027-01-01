@@ -4,7 +4,7 @@ Data visualization for robot debugging.
 
 ## What Is AdvantageScope?
 
-AdvantageScope is XBot's primary data visualization tool. It replaces Shuffleboard for viewing robot data during matches.
+AdvantageScope is XBOT's primary data visualization tool. It replaces Shuffleboard for viewing robot data during matches.
 
 ## What It Shows
 
@@ -38,7 +38,7 @@ scp admin@roboRIO-488-frc.local:/home/lvuser/logs/*.log ./logs/
 
 ## AdvantageKit Logging
 
-XBot uses AdvantageKit for structured logging in subsystems:
+XBOT uses AdvantageKit for structured logging in subsystems:
 
 ```java
 // In subsystem periodic()

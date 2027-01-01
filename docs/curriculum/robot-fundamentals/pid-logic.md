@@ -28,9 +28,9 @@ graph LR
     H --> B
 ```
 
-## PID in XBot
+## PID in XBOT
 
-You do not need to write PID math yourself. XBot provides `PIDManager`:
+You do not need to write PID math yourself. XBOT provides `PIDManager`:
 
 ```java
 // Create PID with a factory (Dagger provides the factory)
@@ -56,7 +56,7 @@ motor.setPower(output);
 
 ### Properties for Tuning
 
-XBot stores PID values as **properties** so you can tune them at runtime without rebuilding:
+XBOT stores PID values as **properties** so you can tune them at runtime without rebuilding:
 
 ```java
 // In ShooterSubsystem constructor
@@ -102,7 +102,7 @@ Oscillation means P is too aggressive. Lower P so the corrections are smaller, o
 
 </details>
 
-**Q3:** Why does XBot store PID values as properties?
+**Q3:** Why does XBOT store PID values as properties?
 
 - [ ] A) To make the code slower
 - [ ] B) So you can tune them without rebuilding the code

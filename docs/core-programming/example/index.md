@@ -1,6 +1,6 @@
 # Code Examples
 
-Real code from XBot's competition robots. Each example links to the live source on GitHub.
+Real code from XBOT's competition robots. Each example links to the live source on GitHub.
 
 ## Available Examples
 

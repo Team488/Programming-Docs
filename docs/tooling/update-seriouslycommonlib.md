@@ -9,12 +9,12 @@ SCL used to be a **git submodule** inside each robot project, and updating it me
 ## Bump the version
 
 1. Make a branch off `main` -- in GitHub Desktop, **Current branch** then **New branch**, named something like `update-scl`.
-2. Find the latest published version on the [XBot Azure Artifacts feed](https://dev.azure.com/Team488/Team%20488%20Builds/_artifacts/feed/XBot).
+2. Find the latest published version on the [XBOT Azure Artifacts feed](https://dev.azure.com/Team488/Team%20488%20Builds/_artifacts/feed/XBOT).
 3. Open `build.gradle` and update the version:
 
    ```groovy
    // When in doubt, use the latest version from
-   // https://dev.azure.com/Team488/Team%20488%20Builds/_artifacts/feed/XBot
+   // https://dev.azure.com/Team488/Team%20488%20Builds/_artifacts/feed/XBOT
    def SeriouslyCommonLibVersion = '20260405.5'
    ```
 

@@ -26,7 +26,7 @@ WPILib (WPI Robotics Library) provides classes for interfacing with the FRC cont
 | **C++** | WPILibC | Better performance, more complex |
 | **Python** | RobotPy | Interpreted, easier to debug |
 
-XBot uses **Java**.
+XBOT uses **Java**.
 
 ## Useful Links
 

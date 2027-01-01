@@ -184,9 +184,9 @@ shooterMotor.setPower(0.5);  // Should print: "WARNING: Shooter cannot run..."
 | **Ready check** | Prevents crashes when hardware is missing |
 | **OOP design** | One class that wraps all motor logic |
 
-### In Real XBot Code
+### In Real XBOT Code
 
-The real `SimpleMotorSubsystem` in XBot does the same thing but also:
+The real `SimpleMotorSubsystem` in XBOT does the same thing but also:
 - Uses Dagger for dependency injection (learn in Core Programming)
 - Uses factories to create motor controllers
 - Uses properties for runtime tuning

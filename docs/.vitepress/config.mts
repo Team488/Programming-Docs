@@ -32,7 +32,7 @@ const coreProgrammingSidebar = [
 
 export default defineConfig({
   base: '/Programming-Docs/',
-  title: 'XBot Programming',
+  title: 'XBOT Programming',
   description: 'FRC Programming Documentation for Team 488',
   themeConfig: {
     logo: { src: '/xbot-logo.png', width: 24, height: 24 },
@@ -142,7 +142,7 @@ export default defineConfig({
       text: 'Edit this page on GitHub',
     },
     footer: {
-      message: 'Built for XBot Robotics Team 488',
+      message: 'Built for XBOT Robotics Team 488',
       copyright: 'FRC FIRST Robotics',
     },
   },

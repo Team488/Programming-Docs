@@ -33,7 +33,7 @@ Devices:  #11 (Drive) ← responds
 
 The electrical team assigns these IDs when they wire the robot. Your contract just reads them.
 
-## How XBot Uses Contracts
+## How XBOT Uses Contracts
 
 ```java
 // Interface: defines what methods every contract must provide
@@ -112,7 +112,7 @@ The contract is the single source of truth for wiring. When the robot is rewired
 
 </details>
 
-**Q2:** Why does XBot have different contract implementations?
+**Q2:** Why does XBOT have different contract implementations?
 
 - [ ] A) To confuse new team members
 - [ ] B) So the same code works on practice and competition robots

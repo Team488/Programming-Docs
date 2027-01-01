@@ -1,12 +1,12 @@
 ---
 layout: home
 hero:
-  name: XBot Programming
+  name: XBOT Programming
   text: FRC Documentation for Team 488
   tagline: Learn to code competition robots. Built for high schoolers new to Java.
   image:
     src: /xbot-logo.png
-    alt: XBot Logo
+    alt: XBOT Logo
   actions:
     - theme: brand
       text: Start Curriculum

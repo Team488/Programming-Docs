@@ -64,7 +64,7 @@ The coast state is brief (usually 100-200ms) and gives the mechanism time to set
 
 </details>
 
-## XBot's BaseMaintainerCommand
+## XBOT's BaseMaintainerCommand
 
 [Source: TeamXbot2026 HoodMaintainerCommand](https://github.com/Team488/TeamXbot2026/blob/main/src/main/java/competition/subsystems/hood/commands/HoodMaintainerCommand.java)
 
@@ -142,7 +142,7 @@ public class HoodMaintainerCommand extends BaseMaintainerCommand<Double, Double>
 | `getHumanInput()` | Human override input |
 | `getHumanInputMagnitude()` | Magnitude of human input (for state machine) |
 
-## Real Maintainers in XBot
+## Real Maintainers in XBOT
 
 [Source: SeriouslyCommonLib BaseMaintainerCommand](https://github.com/Team488/SeriouslyCommonLib/blob/main/src/main/java/xbot/common/command/BaseMaintainerCommand.java)
 

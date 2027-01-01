@@ -9,7 +9,7 @@
 
 ## Integration with XBOT
 
-XBot includes PathPlannerLib as a vendor dependency:
+XBOT includes PathPlannerLib as a vendor dependency:
 
 ```gradle
 // build.gradle

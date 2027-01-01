@@ -27,7 +27,7 @@ Each wheel can **drive** (forward/backward) AND **steer** (rotate) independently
 
 </details>
 
-## XBot's Swerve Architecture
+## XBOT's Swerve Architecture
 
 [Source: SeriouslyCommonLib SwerveModuleSubsystem](https://github.com/Team488/SeriouslyCommonLib/blob/main/src/main/java/xbot/common/subsystems/drive/swerve/SwerveModuleSubsystem.java)
 
